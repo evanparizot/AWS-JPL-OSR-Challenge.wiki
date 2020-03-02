@@ -1,0 +1,7 @@
+2020.03.02
+- research rl-agent
+- download gazebo/ros support programs
+- look at custom gym environment
+- look at reward function in `mars_env.py`
+
+
