@@ -10,3 +10,9 @@
 
 #### Natural Policy Gradient
 - Based on _Minorize-Maximization_ algorithm which optimizes a policy for the maximum discounted rewards.
+- Basic statement is that want to optimize a lower bound function every iteration until policy converges
+- Define an optimization of the lower bound function as a trust region optimization
+
+
+#### Gradient Descent
+- 
